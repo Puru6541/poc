@@ -1,0 +1,7 @@
+{
+  "name": "@platform/customer-a",
+  "private": true,
+  "dependencies": {
+    "@platform/config": "workspace:*"
+  }
+}

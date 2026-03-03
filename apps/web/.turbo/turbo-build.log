@@ -1,0 +1,8 @@
+
+[0m[2m[35m$[0m [2m[1mtsc --noEmit && vite build[0m
+[36mvite v6.4.1 [32mbuilding for production...[36m[39m
+[2K[1Gtransforming (1) [2msrc/main.tsx[22m[2K[1Gtransforming (30) [2m../../node_modules/.bun/react-dom@18.3.1+f4eacebf2041cd4f/node_modules/react-dom/client.js[22m[2K[1G[32m✓[39m 36 modules transformed.
+[2K[1Grendering chunks (1)...[2K[1G[2K[1Gcomputing gzip size (0)...[2K[1Gcomputing gzip size (1)...[2K[1Gcomputing gzip size (2)...[2K[1Gcomputing gzip size (3)...[2K[1G[2mdist/[22m[32mindex.html                 [39m[1m[2m  0.41 kB[22m[1m[22m[2m │ gzip:  0.28 kB[22m
+[2mdist/[22m[2massets/[22m[35mindex-DK_gp8EA.css  [39m[1m[2m  7.13 kB[22m[1m[22m[2m │ gzip:  2.12 kB[22m
+[2mdist/[22m[2massets/[22m[36mindex-2G5J_vKn.js   [39m[1m[2m148.13 kB[22m[1m[22m[2m │ gzip: 47.49 kB[22m
+[32m✓ built in 269ms[39m

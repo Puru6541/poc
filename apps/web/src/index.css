@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/*
+  Tailwind v4 scans files processed by Vite automatically.
+  Workspace packages (packages/**) are imported into the module
+  graph, so their Tailwind classes are detected.
+
+  If you add packages outside the Vite module graph, add:
+  @source "../../../packages";
+*/

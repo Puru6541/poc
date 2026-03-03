@@ -1,0 +1,1 @@
+export { featureRegistry } from './registry';
